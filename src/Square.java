@@ -44,6 +44,11 @@ public class Square {
         this.isWinningSquare = true;
     }
 
+    // Returns if a square is a winning square to be used in the win checker in tictactoeviwer.
+    public boolean isWinningSquare() {
+        return this.isWinningSquare;
+    }
+
     /**
      * Checks if the square has the BLANK marker
      * @return True if the square is empty, False otherwise
